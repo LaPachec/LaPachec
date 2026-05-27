@@ -76,13 +76,11 @@ Projetos com foco em visualização de dados, interfaces administrativas e compo
 
 ## Estatísticas
 
-**Período de acompanhamento:** 01/01/2025 até 31/12/2026
-
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LaPachec\&show_icons=true\&theme=tokyonight\&hide_border=true)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LaPachec\&layout=compact\&theme=tokyonight\&hide_border=true)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=LaPachec\&theme=tokyonight\&hide_border=true)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Lucas&theme=gruvbox&hide_border=true&locale=pt_BR)](https://git.io/streak-stats)
 
 ---
 
