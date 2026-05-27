@@ -1,94 +1,118 @@
-# Olá, eu sou Lucas Araújo 👋
+# Hi, I'm Lucas Araújo 👋
 
-Desenvolvedor em formação com foco em **Tecnologias Web**, construção de aplicações completas e resolução de problemas por meio de lógica, arquitetura e boas práticas de desenvolvimento.
+My journey in technology started with **WorldSkills**, where I competed in the **Industry 4.0** area, working with technologies from both **Automation Technology (AT)** and **Information Technology (IT)**. During this journey, I earned **two silver medals**, which strengthened my technical foundation, problem-solving mindset, and passion for building real solutions through technology.
 
-Atualmente venho desenvolvendo projetos que envolvem **front-end**, **back-end**, **banco de dados**, **APIs REST**, autenticação, dashboards, sistemas administrativos e aplicações com regras de negócio mais completas.
+Currently, I work as an instructor at **SENAI/FIEMG**, where I support students and projects involving web development, system architecture, databases, version control, and modern development practices.
 
----
-
-## Sobre mim
-
-* 🎯 Foco em desenvolvimento web full-stack
-* 💻 Experiência com projetos acadêmicos, práticos e simulados técnicos
-* 🧠 Interesse em lógica de programação, arquitetura de sistemas e boas práticas
-* 🛠️ Desenvolvimento de aplicações com front-end, back-end e banco de dados
-* 📚 Estudo constante de tecnologias, padrões de projeto e organização de código
+I also work as a **WorldSkills trainer** in occupation **#17 - Web Technologies**, helping competitors develop strong technical skills in front-end, back-end, design implementation, logic, documentation, and project delivery. In addition, I mentor programming for **FRC teams**, supporting the development of innovative robotics projects with **Java** and **Python**.
 
 ---
 
-## Tecnologias e ferramentas
+## About me
+
+* 🎯 Focused on full-stack web development and technical training
+* 🏅 Two-time silver medalist in WorldSkills Industry 4.0
+* 👨‍🏫 Instructor at SENAI/FIEMG
+* 🌍 WorldSkills trainer for occupation #17 - Web Technologies
+* 🤖 FRC programming mentor with Java and Python
+* 🧠 Interested in software architecture, business rules, clean code, and problem solving
+* 🚀 Always looking for new challenges and opportunities to grow
+
+---
+
+## Main technologies
 
 ### Front-end
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
 
----
+### Back-end, database and tools
 
-## Projetos em destaque
-
-### Controle Financeiro Compartilhado
-
-Sistema para controle de receitas, despesas, cartões de crédito, faturas, status de pagamento e organização financeira compartilhada.
-
-**Principais pontos:**
-
-* Modelagem de dados para finanças pessoais
-* Regras para despesas individuais e conjuntas
-* Controle de faturas e vencimentos
-* Base para evolução com integrações automáticas
-
-### Gestão de Coworking
-
-Projeto voltado para reserva, visualização e gerenciamento de espaços compartilhados.
-
-**Principais pontos:**
-
-* Fluxo de reserva
-* Tela de checkout e confirmação
-* Organização de salas, horários e disponibilidade
-* Experiência de usuário aplicada ao processo de agendamento
-
-### Dashboards e Aplicações Web
-
-Projetos com foco em visualização de dados, interfaces administrativas e componentes interativos.
-
-**Principais pontos:**
-
-* Componentização de interfaces
-* Filtros, cards, tabelas e indicadores
-* Consumo e organização de dados
-* Responsividade e usabilidade
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge\&logo=mysql\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 
 ---
 
-## O que estou desenvolvendo agora
+## Methodologies and practices
 
-* Aplicações full-stack com regras de negócio reais
-* Organização de repositórios com README, documentação e histórico de commits mais claro
-* Projetos com foco em arquitetura, validação de dados e experiência do usuário
-* Estudos e práticas voltadas para desenvolvimento web competitivo e profissional
-
----
-
-## Estatísticas
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LaPachec\&show_icons=true\&theme=tokyonight\&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LaPachec\&layout=compact\&theme=tokyonight\&hide_border=true)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Lucas&theme=gruvbox&hide_border=true&locale=pt_BR)](https://git.io/streak-stats)
+* Scrum and Agile practices
+* Git and version control workflows
+* Requirements analysis and business rules
+* REST API development and integration
+* Database modeling and SQL
+* Responsive and accessible interfaces
+* Technical documentation and project organization
 
 ---
 
-## Contato
+## Highlighted project
+
+### [PE-FIFA](https://github.com/LaPachec/PE-FIFA)
+
+A complete project focused on football-related management, organization and competition features.
+
+**Main points:**
+
+* Complete project flow
+* Business rules applied to a real scenario
+* Interface focused on usability
+* Organized structure for project presentation
+
+---
+
+## Projects in development
+
+### Shared Financial Control
+
+This project is currently under development and is not pinned yet. It is being built to manage income, expenses, credit cards, invoices, payment status, due dates, and shared financial organization.
+
+**Current focus:**
+
+* Data modeling for personal and shared finances
+* Individual and joint expense rules
+* Credit card invoice control
+* Payment status and due date management
+* Foundation for future automatic integrations
+
+---
+
+## What I am currently working on
+
+* Full-stack applications with real business rules
+* React, Next.js and TypeScript projects
+* Back-end logic, REST APIs and database modeling
+* Repository organization with clearer READMEs, documentation and commits
+* Training routines for WorldSkills Web Technologies
+* Programming mentorship for FRC robotics projects
+
+---
+
+## GitHub statistics
+
+**Tracking period:** 01/01/2025 to 31/12/2026
+
+<!-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LaPachec\&show_icons=true\&theme=tokyonight\&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LaPachec\&layout=compact\&theme=tokyonight\&hide_border=true) -->
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=LaPachec\&theme=tokyonight\&hide_border=true)](https://git.io/streak-stats)
+
+---
+
+## Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-LaPachec-181717?style=for-the-badge\&logo=github)](https://github.com/LaPachec)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Lucas%20Araújo-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/lucas-araujo-3007b9354/)
 
 ---
 
-> “Código limpo, lógica bem construída e interface clara transformam uma ideia em produto.”
+> “Clean code, well-built logic, and clear interfaces turn ideas into real products.”
